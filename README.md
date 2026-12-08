@@ -9,6 +9,7 @@
 | --- | --- | --- | --- |
 | 5歳階級別・町名別人口 | [静岡市](https://www.city.shizuoka.lg.jp/000_001587.html) | 3か月ごと | `data/raw/shizuoka_city/machi_5sai_年-月.xls` |
 | 1歳階級別・区別人口 | 同上 | 3か月ごと | `data/raw/shizuoka_city/ku_1sai_年-月.xls` |
+| 指定自動車教習所の免許の種類別・教習所別の運転免許取得者数 | [静岡県警察](https://www.pref.shizuoka.jp/police/shinse/menkyo/kyoshusho/jikosharitsu.html) | 年1回 | `data/raw/shizuoka_police/jikosharitsu.html` |
 
 取得した時点・元のURL・取得日時は `data/raw/shizuoka_city/manifest.json` に記録されます。
 
@@ -20,6 +21,12 @@
 | `shizuoka_machi_5sai.csv` | 町ごと・性別ごとの5歳階級別人口（時点×町×性別） |
 | `shizuoka_ku_1sai.csv` | 区ごとの1歳刻み人口（時点×区×日本人/外国人×性別×年齢）。18歳人口などに使う |
 | `shizuoka_population_check.csv` | 検算の結果（町の合計＝市の合計、町名別＝区別） |
+| `population_18sai.csv` | 市町別の18歳人口（各年9月末） |
+| `shizuoka_police_kyoshusho.csv` | 教習所別の運転免許取得者数・事故人員・事故者率（免許の種類×年×教習所、暦年） |
+| `police_futsu.csv` | 上のうち普通自動車免許の取得者数だけ（番号・教習所・年・取得者数） |
+| `shizuoka_police_check.csv` | 検算の結果（教習所の合計＝表の合計行） |
+
+県警の表で空欄のところ（その年の公表がない教習所）は、0ではなく空欄のままにしています。
 
 - Excel やCSVを開くソフトでそのまま開けます（文字化けしない形式で保存しています）。
 - 「時点」は `2025-09` のように「年-月」で、その月の末日時点の住民基本台帳人口です。
@@ -36,7 +43,7 @@
 ## 手で動かす方法
 
 1. このリポジトリの GitHub 画面で、上の **「Actions」** タブを開く
-2. 左の一覧から **「静岡市 人口データの取得」** を選ぶ
+2. 左の一覧から **「静岡市 人口データの取得」** または **「静岡県警 取得者数の取得」** を選ぶ
 3. 右の **「Run workflow」** → 緑の **「Run workflow」** を押す
 4. 数分で終わります。新しいデータがあれば `data/` に自動で保存されます
 

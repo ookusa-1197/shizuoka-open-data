@@ -6,6 +6,7 @@ data/raw/shizuoka_city/ の Excel を、分析に使える CSV に整える。
   shizuoka_machi_5sai.csv     町名別・5歳階級別人口（時点×町×性別、年齢階級は列）
   shizuoka_machi_15-19.csv    町名別の15～19歳人口と総人口（時点×町、総数のみ）
   shizuoka_ku_1sai.csv        区別・1歳階級別人口（時点×区×区分×性別×年齢）
+  population_18sai.csv        市町別の18歳人口（各年9月末）
   shizuoka_population_check.csv  検算結果（町の合計＝市の合計、町名別＝区別）
 
 秘匿について:
@@ -137,6 +138,10 @@ def main():
         .to_csv(OUT / "shizuoka_machi_15-19.csv", index=False, encoding="utf-8-sig")
     k = pd.DataFrame(ku)
     k.to_csv(OUT / "shizuoka_ku_1sai.csv", index=False, encoding="utf-8-sig")
+    # 18歳人口（市全体・各年9月末）。他の市町を足すときも同じ形（市町・年・18歳人口）で追記する
+    a18 = k[(k["区分"] == "総数") & (k["区"] == "市全体") & (k["性別"] == "総数") & (k["年齢"] == "18歳") & k["時点"].str.endswith("-09")]
+    pd.DataFrame({"市町": "静岡市", "年": a18["時点"].str[:4].astype(int), "18歳人口": a18["人口"].astype(int)}) \
+        .to_csv(OUT / "population_18sai.csv", index=False, encoding="utf-8-sig")
 
     # 町名別（5歳）と区別（1歳）の突き合わせ：市全体・総数の15～19歳
     for p in sorted(k["時点"].unique()):

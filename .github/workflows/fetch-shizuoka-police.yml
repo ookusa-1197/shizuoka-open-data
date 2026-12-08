@@ -1,0 +1,69 @@
+# 静岡県警の教習所別 運転免許取得者数のページを取得し、表に整える
+# 動くとき：毎月10日 9時27分（日本時間）／手動／プログラムを更新したとき
+# 公表は年1回だが、公表日が決まっていないため毎月確認する。ページが変わっていなければ何も保存しない。
+name: 静岡県警 取得者数の取得
+
+on:
+  schedule:
+    - cron: "27 0 10 * *"
+  workflow_dispatch:
+  push:
+    branches: [main, "setup/**"]
+    paths:
+      - "scripts/fetch_shizuoka_police.py"
+      - "scripts/process_shizuoka_police.py"
+      - ".github/workflows/fetch-shizuoka-police.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-shizuoka-police
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 必要な部品を入れる
+        run: pip install -r requirements.txt
+
+      - name: 非公開データが混ざっていないか点検（取得前）
+        env:
+          GUARD_EXTRA_WORDS: ${{ secrets.GUARD_EXTRA_WORDS }}
+        run: python scripts/check_no_private_data.py
+
+      - name: 県警のページを取得
+        run: python scripts/fetch_shizuoka_police.py
+
+      - name: 表に整える（整形プログラムがあれば）
+        run: |
+          if [ -f scripts/process_shizuoka_police.py ]; then
+            python scripts/process_shizuoka_police.py
+          else
+            echo "整形プログラムはまだありません。"
+          fi
+
+      - name: 非公開データが混ざっていないか点検（保存前）
+        env:
+          GUARD_EXTRA_WORDS: ${{ secrets.GUARD_EXTRA_WORDS }}
+        run: python scripts/check_no_private_data.py
+
+      - name: 取得結果を保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "新しいデータはありません。"
+          else
+            git commit -m "静岡県警 取得者数を取得（$(date -u +%Y-%m-%d)）"
+            git push
+          fi
