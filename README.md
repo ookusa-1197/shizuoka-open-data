@@ -9,6 +9,7 @@
 | --- | --- | --- | --- |
 | 5歳階級別・町名別人口 | [静岡市](https://www.city.shizuoka.lg.jp/000_001587.html) | 3か月ごと | `data/raw/shizuoka_city/machi_5sai_年-月.xls` |
 | 1歳階級別・区別人口 | 同上 | 3か月ごと | `data/raw/shizuoka_city/ku_1sai_年-月.xls` |
+| 静岡県の市区町村別・年齢（各歳）別人口（静岡県年齢別人口推計、各年10月1日） | [統計センターしずおか](https://toukei.pref.shizuoka.jp/jinkoushugyouhan/data/02-040/60-28nenreibetu.html)（CC BY 2.1） | 年1回 | `data/raw/shizuoka_pref_age/` |
 | 指定自動車教習所の免許の種類別・教習所別の運転免許取得者数 | [静岡県警察](https://www.pref.shizuoka.jp/police/shinse/menkyo/kyoshusho/jikosharitsu.html) | 年1回 | `data/raw/shizuoka_police/jikosharitsu.html` |
 
 取得した時点・元のURL・取得日時は `data/raw/shizuoka_city/manifest.json` に記録されます。
@@ -21,7 +22,9 @@
 | `shizuoka_machi_5sai.csv` | 町ごと・性別ごとの5歳階級別人口（時点×町×性別） |
 | `shizuoka_ku_1sai.csv` | 区ごとの1歳刻み人口（時点×区×日本人/外国人×性別×年齢）。18歳人口などに使う |
 | `shizuoka_population_check.csv` | 検算の結果（町の合計＝市の合計、町名別＝区別） |
-| `population_18sai.csv` | 市町別の18歳人口（各年9月末） |
+| `population_18sai.csv` | 静岡市の18歳人口（各年9月末、住民基本台帳） |
+| `pref_age_shichoson.csv` | 県内の市区町村別・年齢（各歳）別人口（各年10月1日、男女計）。市区町村名は郡名を付けない形（例：清水町、静岡市葵区） |
+| `pref_age_check.csv` | 検算の結果（市町の合計＝県計、区の合計＝市） |
 | `shizuoka_police_kyoshusho.csv` | 教習所別の運転免許取得者数・事故人員・事故者率（免許の種類×年×教習所、暦年） |
 | `police_futsu.csv` | 上のうち普通自動車免許の取得者数だけ（番号・教習所・年・取得者数） |
 | `shizuoka_police_check.csv` | 検算の結果（教習所の合計＝表の合計行） |
