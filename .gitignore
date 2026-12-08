@@ -30,3 +30,6 @@ venv/
 # --- 秘密情報（APIキーなど）はファイルに書かず、GitHub の Secrets に置く ---
 .env
 *.key
+
+!data/raw/shizuoka_pref_age/*.xls
+!data/raw/shizuoka_pref_age/*.xlsx

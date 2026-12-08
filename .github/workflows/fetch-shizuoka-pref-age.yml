@@ -1,0 +1,71 @@
+# 静岡県の市区町村別・年齢（各歳）別人口（静岡県年齢別人口推計、各年10月1日）を取得する
+# 動くとき：毎月10日 9時37分（日本時間）／手動／プログラムを更新したとき
+# 公表は年1回だが、公表日が決まっていないため毎月確認する。
+# 新しいデータがなければ何も保存しない。
+name: 静岡県 市区町別年齢別人口の取得
+
+on:
+  schedule:
+    # GitHub の時刻は世界標準時（UTC）。0時37分（UTC）＝日本時間 9時37分
+    - cron: "37 0 10 * *"
+  workflow_dispatch:
+  push:
+    branches: [main, "setup/**"]
+    paths:
+      - "scripts/fetch_shizuoka_pref_age.py"
+      - "scripts/process_shizuoka_pref_age.py"
+      - ".github/workflows/fetch-shizuoka-pref-age.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-shizuoka-pref-age
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 必要な部品を入れる
+        run: pip install -r requirements.txt
+
+      - name: 非公開データが混ざっていないか点検（取得前）
+        env:
+          GUARD_EXTRA_WORDS: ${{ secrets.GUARD_EXTRA_WORDS }}
+        run: python scripts/check_no_private_data.py
+
+      - name: 県のExcelを取得
+        run: python scripts/fetch_shizuoka_pref_age.py --since 2020
+
+      - name: 表に整える（整形プログラムがあれば）
+        run: |
+          if [ -f scripts/process_shizuoka_pref_age.py ]; then
+            python scripts/process_shizuoka_pref_age.py
+          else
+            echo "整形プログラムはまだありません。"
+          fi
+
+      - name: 非公開データが混ざっていないか点検（保存前）
+        env:
+          GUARD_EXTRA_WORDS: ${{ secrets.GUARD_EXTRA_WORDS }}
+        run: python scripts/check_no_private_data.py
+
+      - name: 取得結果を保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "新しいデータはありません。"
+          else
+            git commit -m "静岡県 市区町別年齢別人口を取得（$(date -u +%Y-%m-%d)）"
+            git push
+          fi
