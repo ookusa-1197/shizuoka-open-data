@@ -1,0 +1,384 @@
+{
+  "source_page": "https://www.city.shizuoka.lg.jp/000_001587.html",
+  "files": {
+    "ku_1sai_2020-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000850552.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和2年3月データ（エクセル：105KB）",
+      "point": "2020-03",
+      "bytes": 107520,
+      "fetched_at": "2026-12-08T05:58:19+00:00"
+    },
+    "ku_1sai_2020-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000862203.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和2年6月データ（エクセル：100KB）",
+      "point": "2020-06",
+      "bytes": 101888,
+      "fetched_at": "2026-12-08T05:58:23+00:00"
+    },
+    "ku_1sai_2020-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000868443.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和2年9月データ（エクセル：108KB）",
+      "point": "2020-09",
+      "bytes": 110080,
+      "fetched_at": "2026-12-08T05:58:28+00:00"
+    },
+    "ku_1sai_2020-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000880040.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和2年12月データ（エクセル：99KB）",
+      "point": "2020-12",
+      "bytes": 101376,
+      "fetched_at": "2026-12-08T05:58:32+00:00"
+    },
+    "ku_1sai_2021-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000892073.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和3年3月データ（エクセル：105KB）",
+      "point": "2021-03",
+      "bytes": 107520,
+      "fetched_at": "2026-12-08T05:58:36+00:00"
+    },
+    "ku_1sai_2021-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000902334.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和3年6月データ（エクセル：106KB）",
+      "point": "2021-06",
+      "bytes": 108544,
+      "fetched_at": "2026-12-08T05:58:40+00:00"
+    },
+    "ku_1sai_2021-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000912916.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和3年9月データ（エクセル：100KB）",
+      "point": "2021-09",
+      "bytes": 102400,
+      "fetched_at": "2026-12-08T05:58:44+00:00"
+    },
+    "ku_1sai_2021-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000922613.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和3年12月データ（エクセル：100KB）",
+      "point": "2021-12",
+      "bytes": 102400,
+      "fetched_at": "2026-12-08T05:58:48+00:00"
+    },
+    "ku_1sai_2022-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000932942.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和4年3月データ（エクセル：104KB）",
+      "point": "2022-03",
+      "bytes": 105984,
+      "fetched_at": "2026-12-08T05:58:52+00:00"
+    },
+    "ku_1sai_2022-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000943276.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和4年6月データ（エクセル：95KB）",
+      "point": "2022-06",
+      "bytes": 97280,
+      "fetched_at": "2026-12-08T05:58:56+00:00"
+    },
+    "ku_1sai_2022-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000953834.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和4年9月データ（エクセル：95KB）",
+      "point": "2022-09",
+      "bytes": 97280,
+      "fetched_at": "2026-12-08T05:59:00+00:00"
+    },
+    "ku_1sai_2022-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000963423.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和4年12月データ（エクセル：95KB）",
+      "point": "2022-12",
+      "bytes": 97280,
+      "fetched_at": "2026-12-08T05:59:04+00:00"
+    },
+    "ku_1sai_2023-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000979309.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和5年3月データ（エクセル：93KB）",
+      "point": "2023-03",
+      "bytes": 94720,
+      "fetched_at": "2026-12-08T05:59:07+00:00"
+    },
+    "ku_1sai_2023-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000985636.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和5年6月データ（エクセル：96KB）",
+      "point": "2023-06",
+      "bytes": 97792,
+      "fetched_at": "2026-12-08T05:59:11+00:00"
+    },
+    "ku_1sai_2023-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000994543.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和5年9月データ（エクセル：95KB）",
+      "point": "2023-09",
+      "bytes": 97280,
+      "fetched_at": "2026-12-08T05:59:16+00:00"
+    },
+    "ku_1sai_2023-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/001003062.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和5年12月データ（エクセル：95KB）",
+      "point": "2023-12",
+      "bytes": 97280,
+      "fetched_at": "2026-12-08T05:59:20+00:00"
+    },
+    "ku_1sai_2024-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/31jinkoall-060331.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和6年3月データ（エクセル：111KB）",
+      "point": "2024-03",
+      "bytes": 113152,
+      "fetched_at": "2026-12-08T05:59:24+00:00"
+    },
+    "ku_1sai_2024-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/31jinkoall-060630.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和6年6月データ（エクセル：111KB）",
+      "point": "2024-06",
+      "bytes": 113152,
+      "fetched_at": "2026-12-08T05:59:28+00:00"
+    },
+    "ku_1sai_2024-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/31jinkoall-060930.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和6年9月データ（エクセル：108KB）",
+      "point": "2024-09",
+      "bytes": 110592,
+      "fetched_at": "2026-12-08T05:59:32+00:00"
+    },
+    "ku_1sai_2024-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/31jinkoall-061231.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和6年12月データ（エクセル：111KB）",
+      "point": "2024-12",
+      "bytes": 113152,
+      "fetched_at": "2026-12-08T05:59:36+00:00"
+    },
+    "ku_1sai_2025-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/31jinkoall-070331.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和7年3月データ（エクセル：111KB）",
+      "point": "2025-03",
+      "bytes": 113152,
+      "fetched_at": "2026-12-08T05:59:40+00:00"
+    },
+    "ku_1sai_2025-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/31jinkoall-070630.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和7年6月データ（エクセル：111KB）",
+      "point": "2025-06",
+      "bytes": 113152,
+      "fetched_at": "2026-12-08T05:59:44+00:00"
+    },
+    "ku_1sai_2025-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/31jinkoall-070930.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和7年9月データ（エクセル：111KB）",
+      "point": "2025-09",
+      "bytes": 113152,
+      "fetched_at": "2026-12-08T05:59:48+00:00"
+    },
+    "ku_1sai_2025-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/31jinkoall-071231.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和7年12月データ（エクセル：111KB）",
+      "point": "2025-12",
+      "bytes": 113664,
+      "fetched_at": "2026-12-08T05:59:52+00:00"
+    },
+    "ku_1sai_2026-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/31jinkoall-080331.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和8年3月31日データ（エクセル：111KB）",
+      "point": "2026-03",
+      "bytes": 113664,
+      "fetched_at": "2026-12-08T05:59:56+00:00"
+    },
+    "ku_1sai_2026-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/31jinkoall-080630.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和8年6月30日データ（エクセル：111KB）",
+      "point": "2026-06",
+      "bytes": 113152,
+      "fetched_at": "2026-12-08T06:00:00+00:00"
+    },
+    "ku_1sai_2026-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/31jinkoall-080930.xls",
+      "link_text": "1歳階級別・静岡市区別人口令和8年9月30日データ（エクセル：111KB）",
+      "point": "2026-09",
+      "bytes": 113152,
+      "fetched_at": "2026-12-08T06:00:04+00:00"
+    },
+    "machi_5sai_2020-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000850551.xls",
+      "link_text": "5歳階級別・町名別人口令和2年3月データ（エクセル：613KB）",
+      "point": "2020-03",
+      "bytes": 627200,
+      "fetched_at": "2026-12-08T06:00:09+00:00"
+    },
+    "machi_5sai_2020-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000862202.xls",
+      "link_text": "5歳階級別・町名別人口令和2年6月データ（エクセル：606KB）",
+      "point": "2020-06",
+      "bytes": 620032,
+      "fetched_at": "2026-12-08T06:00:14+00:00"
+    },
+    "machi_5sai_2020-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000868442.xls",
+      "link_text": "5歳階級別・町名別人口令和2年9月データ（エクセル：613KB）",
+      "point": "2020-09",
+      "bytes": 627200,
+      "fetched_at": "2026-12-08T06:00:19+00:00"
+    },
+    "machi_5sai_2020-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000880039.xls",
+      "link_text": "5歳階級別・町名別人口令和2年12月データ（エクセル：613KB）",
+      "point": "2020-12",
+      "bytes": 627200,
+      "fetched_at": "2026-12-08T06:00:23+00:00"
+    },
+    "machi_5sai_2021-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000892196.xls",
+      "link_text": "5歳階級別・町名別人口令和3年3月データ（エクセル：608KB）",
+      "point": "2021-03",
+      "bytes": 622592,
+      "fetched_at": "2026-12-08T06:00:27+00:00"
+    },
+    "machi_5sai_2021-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000902333.xls",
+      "link_text": "5歳階級別・町名別人口令和3年6月データ（エクセル：605KB）",
+      "point": "2021-06",
+      "bytes": 619520,
+      "fetched_at": "2026-12-08T06:00:32+00:00"
+    },
+    "machi_5sai_2021-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000912915.xls",
+      "link_text": "5歳階級別・町名別人口令和3年9月データ（エクセル：613KB）",
+      "point": "2021-09",
+      "bytes": 627712,
+      "fetched_at": "2026-12-08T06:00:36+00:00"
+    },
+    "machi_5sai_2021-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000922612.xls",
+      "link_text": "5歳階級別・町名別人口令和3年12月データ（エクセル：624KB）",
+      "point": "2021-12",
+      "bytes": 638464,
+      "fetched_at": "2026-12-08T06:00:41+00:00"
+    },
+    "machi_5sai_2022-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000934517.xls",
+      "link_text": "5歳階級別・町名別人口令和4年3月データ（エクセル：640KB）",
+      "point": "2022-03",
+      "bytes": 654848,
+      "fetched_at": "2026-12-08T06:00:45+00:00"
+    },
+    "machi_5sai_2022-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000943130.xls",
+      "link_text": "5歳階級別・町名別人口令和4年6月データ（エクセル：608KB）",
+      "point": "2022-06",
+      "bytes": 622080,
+      "fetched_at": "2026-12-08T06:00:50+00:00"
+    },
+    "machi_5sai_2022-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000953833.xls",
+      "link_text": "5歳階級別・町名別人口令和4年9月データ（エクセル：608KB）",
+      "point": "2022-09",
+      "bytes": 622592,
+      "fetched_at": "2026-12-08T06:00:54+00:00"
+    },
+    "machi_5sai_2022-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000963422.xls",
+      "link_text": "5歳階級別・町名別人口令和4年12月データ（エクセル：605KB）",
+      "point": "2022-12",
+      "bytes": 619008,
+      "fetched_at": "2026-12-08T06:00:59+00:00"
+    },
+    "machi_5sai_2023-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000975493.xls",
+      "link_text": "5歳階級別・町名別人口令和5年3月データ（エクセル：611KB）",
+      "point": "2023-03",
+      "bytes": 625664,
+      "fetched_at": "2026-12-08T06:01:04+00:00"
+    },
+    "machi_5sai_2023-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000985773.xls",
+      "link_text": "5歳階級別・町名別人口令和5年6月データ（エクセル：615KB）",
+      "point": "2023-06",
+      "bytes": 629760,
+      "fetched_at": "2026-12-08T06:01:09+00:00"
+    },
+    "machi_5sai_2023-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/000994542.xls",
+      "link_text": "5歳階級別・町名別人口令和5年9月データ（エクセル：616KB）",
+      "point": "2023-09",
+      "bytes": 630272,
+      "fetched_at": "2026-12-08T06:01:13+00:00"
+    },
+    "machi_5sai_2023-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/001003061.xls",
+      "link_text": "5歳階級別・町名別人口令和5年12月データ（エクセル：610KB）",
+      "point": "2023-12",
+      "bytes": 624640,
+      "fetched_at": "2026-12-08T06:01:18+00:00"
+    },
+    "machi_5sai_2024-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/21jinkomati060331.xls",
+      "link_text": "5歳階級別・町名別人口令和6年3月データ（エクセル：628KB）",
+      "point": "2024-03",
+      "bytes": 643072,
+      "fetched_at": "2026-12-08T06:01:23+00:00"
+    },
+    "machi_5sai_2024-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/21jinkomati060630.xls",
+      "link_text": "5歳階級別・町名別人口令和6年6月データ（エクセル：626KB）",
+      "point": "2024-06",
+      "bytes": 641024,
+      "fetched_at": "2026-12-08T06:01:28+00:00"
+    },
+    "machi_5sai_2024-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/21jinkomati060930.xls",
+      "link_text": "5歳階級別・町名別人口令和6年9月データ（エクセル：637KB）",
+      "point": "2024-09",
+      "bytes": 652288,
+      "fetched_at": "2026-12-08T06:01:32+00:00"
+    },
+    "machi_5sai_2024-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/21jinkomati061231.xls",
+      "link_text": "5歳階級別・町名別人口令和6年12月データ（エクセル：630KB）",
+      "point": "2024-12",
+      "bytes": 644608,
+      "fetched_at": "2026-12-08T06:01:37+00:00"
+    },
+    "machi_5sai_2025-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/21jinkomati-070331.xls",
+      "link_text": "5歳階級別・町名別人口令和7年3月データ（エクセル：624KB）",
+      "point": "2025-03",
+      "bytes": 638976,
+      "fetched_at": "2026-12-08T06:01:41+00:00"
+    },
+    "machi_5sai_2025-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/21jinkomati-070630.xls",
+      "link_text": "5歳階級別・町名別人口令和7年6月データ（エクセル：626KB）",
+      "point": "2025-06",
+      "bytes": 640512,
+      "fetched_at": "2026-12-08T06:01:46+00:00"
+    },
+    "machi_5sai_2025-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/21jinkomati-070930.xls",
+      "link_text": "5歳階級別・町名別人口令和7年9月データ（エクセル：626KB）",
+      "point": "2025-09",
+      "bytes": 640512,
+      "fetched_at": "2026-12-08T06:01:51+00:00"
+    },
+    "machi_5sai_2025-12.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/21jinkomati-071231.xls",
+      "link_text": "5歳階級別・町名別人口令和7年12月データ（エクセル：626KB）",
+      "point": "2025-12",
+      "bytes": 641024,
+      "fetched_at": "2026-12-08T06:01:56+00:00"
+    },
+    "machi_5sai_2026-03.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/21jinkomati-080331.xls",
+      "link_text": "5歳階級別・町名別人口令和8年3月31日データ（エクセル：625KB）",
+      "point": "2026-03",
+      "bytes": 640000,
+      "fetched_at": "2026-12-08T06:02:00+00:00"
+    },
+    "machi_5sai_2026-06.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/21jinkomati-080630.xls",
+      "link_text": "5歳階級別・町名別人口令和8年6月30日データ（エクセル：657KB）",
+      "point": "2026-06",
+      "bytes": 672256,
+      "fetched_at": "2026-12-08T06:02:04+00:00"
+    },
+    "machi_5sai_2026-09.xls": {
+      "url": "https://www.city.shizuoka.lg.jp/documents/5632/21jinkomati-080930.xls",
+      "link_text": "5歳階級別・町名別人口令和8年9月30日データ（エクセル：630KB）",
+      "point": "2026-09",
+      "bytes": 645120,
+      "fetched_at": "2026-12-08T06:02:08+00:00"
+    }
+  },
+  "checked_at": "2026-12-08T06:04:53+00:00"
+}
