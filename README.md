@@ -10,6 +10,7 @@
 | 5歳階級別・町名別人口 | [静岡市](https://www.city.shizuoka.lg.jp/000_001587.html) | 3か月ごと | `data/raw/shizuoka_city/machi_5sai_年-月.xls` |
 | 1歳階級別・区別人口 | 同上 | 3か月ごと | `data/raw/shizuoka_city/ku_1sai_年-月.xls` |
 | 静岡県の市区町村別・年齢（各歳）別人口（静岡県年齢別人口推計、各年10月1日） | [統計センターしずおか](https://toukei.pref.shizuoka.jp/jinkoushugyouhan/data/02-040/60-28nenreibetu.html)（CC BY 2.1） | 年1回 | `data/raw/shizuoka_pref_age/` |
+| 浜松市の町字別・年齢別人口（区ごと、各年10月1日） | [浜松市](https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_nenreibetsu.html) | 年2回（使うのは10月1日現在） | `data/raw/hamamatsu_city_age/年-10-01_区.xls(x)` |
 | 指定自動車教習所の免許の種類別・教習所別の運転免許取得者数 | [静岡県警察](https://www.pref.shizuoka.jp/police/shinse/menkyo/kyoshusho/jikosharitsu.html) | 年1回 | `data/raw/shizuoka_police/jikosharitsu.html` |
 
 取得した時点・元のURL・取得日時は `data/raw/shizuoka_city/manifest.json` に記録されます。
@@ -25,6 +26,9 @@
 | `population_18sai.csv` | 静岡市の18歳人口（各年9月末、住民基本台帳） |
 | `pref_age_shichoson.csv` | 県内の市区町村別・年齢（各歳）別人口（各年10月1日、男女計）。市区町村名は郡名を付けない形（例：清水町、静岡市葵区） |
 | `pref_age_check.csv` | 検算の結果（市町の合計＝県計、区の合計＝市） |
+| `hamamatsu_machi_age.csv` | 浜松市の町字ごとの13～19歳（各歳）・15～19歳・総人口（各年10月1日）。2024年の区の再編をまたいで比べられるよう「現在の区」を付け、町名は最新の表記（ヶ→ケ、園→薗など）にそろえている。秘匿された町字は空欄で、秘匿グループの番号で合算先と対応する |
+| `hamamatsu_machi_15-19.csv` | 上を入校分析アプリ用に、静岡市の `shizuoka_machi_15-19.csv` と同じ列の形にしたもの（区は現在の区） |
+| `hamamatsu_age_check.csv` | 検算の結果（町字の合計＝地区、地区の合計＝区、区の合計＝市） |
 | `shizuoka_police_kyoshusho.csv` | 教習所別の運転免許取得者数・事故人員・事故者率（免許の種類×年×教習所、暦年） |
 | `police_futsu.csv` | 上のうち普通自動車免許の取得者数だけ（番号・教習所・年・取得者数） |
 | `shizuoka_police_check.csv` | 検算の結果（教習所の合計＝表の合計行） |
@@ -39,7 +43,7 @@
 
 ## 自動で動くタイミング
 
-**毎月10日 午前9時17分ごろ**（日本時間）に自動で動きます。
+**毎月10日 午前9時17分ごろ**（日本時間）に自動で動きます（静岡市。県警は9時27分、静岡県は9時37分、浜松市は9時47分ごろ）。
 市のデータは3か月ごと（3月末・6月末・9月末・12月末時点）の更新です。新しいデータがない月は、何も保存されません。
 失敗したときは、GitHub に登録しているメールアドレスに GitHub から通知が届きます。
 
