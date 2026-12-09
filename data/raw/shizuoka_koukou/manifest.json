@@ -1,0 +1,38 @@
+{
+  "source_page": "https://www.pref.shizuoka.jp/kodomokyoiku/school/kyoiku/1003764/1003891/index.html",
+  "files": {
+    "shigan_2023.pdf": {
+      "入学年度": 2023,
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/031/855/r5saishuuseishiganshasuuhenkogo.pdf",
+      "link_text": "令和5年度静岡県公立高等学校入学者選抜の志願状況（志願変更後）（PDF126.0KB）",
+      "page": "https://www.pref.shizuoka.jp/kodomokyoiku/school/kyoiku/1003764/1003891/1031855.html",
+      "bytes": 129068,
+      "fetched_at": "2026-12-09T01:08:11+00:00"
+    },
+    "shigan_2024.pdf": {
+      "入学年度": 2024,
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/054/127/r6shigansyasuuhenkougo.pdf",
+      "link_text": "令和6年度静岡県公立高等学校入学者選抜の志願状況（志願変更後）（PDF243.9KB）",
+      "page": "https://www.pref.shizuoka.jp/kodomokyoiku/school/kyoiku/1003764/1003891/1054127.html",
+      "bytes": 249801,
+      "fetched_at": "2026-12-09T01:08:18+00:00"
+    },
+    "shigan_2025.pdf": {
+      "入学年度": 2025,
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/063/460/r7sigansyasuuhenkougo.pdf",
+      "link_text": "令和7年度静岡県公立高等学校入学者選抜の志願状況（志願変更後）（PDF740.1KB）",
+      "page": "https://www.pref.shizuoka.jp/kodomokyoiku/school/kyoiku/1003764/1003891/1063460.html",
+      "bytes": 757836,
+      "fetched_at": "2026-12-09T01:08:26+00:00"
+    },
+    "shigan_2026.pdf": {
+      "入学年度": 2026,
+      "url": "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/072/279/r8shigansyasuusiganhennkougo1.pdf",
+      "link_text": "令和8年度静岡県公立高等学校入学者選抜の志願状況（志願変更後）（PDF359.0KB）",
+      "page": "https://www.pref.shizuoka.jp/kodomokyoiku/school/kyoiku/1003764/1003891/1072279.html",
+      "bytes": 367580,
+      "fetched_at": "2026-12-09T01:08:34+00:00"
+    }
+  },
+  "updated_at": "2026-12-09T01:08:38+00:00"
+}
