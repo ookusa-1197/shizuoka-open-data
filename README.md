@@ -11,6 +11,8 @@
 | 1歳階級別・区別人口 | 同上 | 3か月ごと | `data/raw/shizuoka_city/ku_1sai_年-月.xls` |
 | 静岡県の市区町村別・年齢（各歳）別人口（静岡県年齢別人口推計、各年10月1日） | [統計センターしずおか](https://toukei.pref.shizuoka.jp/jinkoushugyouhan/data/02-040/60-28nenreibetu.html)（CC BY 2.1） | 年1回 | `data/raw/shizuoka_pref_age/` |
 | 浜松市の町字別・年齢別人口（区ごと、各年10月1日） | [浜松市](https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_nenreibetsu.html) | 年2回（使うのは10月1日現在） | `data/raw/hamamatsu_city_age/年-10-01_区.xls(x)` |
+| 静岡県公立高校の学校・学科ごとの募集定員・志願者数（志願状況（志願変更後）） | [静岡県教育委員会](https://www.pref.shizuoka.jp/kodomokyoiku/school/kyoiku/1003764/1003891/index.html) | 年1回（2月ごろ） | `data/raw/shizuoka_koukou/shigan_入学年度.pdf` |
+| 国公立大学の学科別学生数・入学者数（大学基本情報 8-D、各年5月1日） | [大学改革支援・学位授与機構](https://portal.niad.ac.jp/ptrt/table.html) | 年1回 | `data/raw/niad_daigaku/8D_年.xlsx` |
 | 指定自動車教習所の免許の種類別・教習所別の運転免許取得者数 | [静岡県警察](https://www.pref.shizuoka.jp/police/shinse/menkyo/kyoshusho/jikosharitsu.html) | 年1回 | `data/raw/shizuoka_police/jikosharitsu.html` |
 
 取得した時点・元のURL・取得日時は `data/raw/shizuoka_city/manifest.json` に記録されます。
@@ -29,6 +31,10 @@
 | `hamamatsu_machi_age.csv` | 浜松市の町字ごとの13～19歳（各歳）・15～19歳・総人口（各年10月1日）。2024年の区の再編をまたいで比べられるよう「現在の区」を付け、町名は最新の表記（ヶ→ケ、園→薗など）にそろえている。秘匿された町字は空欄で、秘匿グループの番号で合算先と対応する |
 | `hamamatsu_machi_15-19.csv` | 上を入校分析アプリ用に、静岡市の `shizuoka_machi_15-19.csv` と同じ列の形にしたもの（区は現在の区） |
 | `hamamatsu_age_check.csv` | 検算の結果（町字の合計＝地区、地区の合計＝区、区の合計＝市） |
+| `shizuoka_koukou_teiin.csv` | 静岡県公立高校の学校・学科ごとの募集定員と志願者数（入学年度×課程×学校×学科）。全日制・定時制・単位制による定時制。特別選抜の表は学校の重複になるので含めない。併設型中高一貫校（沼津市立沼津・清水南・浜松西）は、募集定員に中等部からの入学予定者を含まないので、その人数を別の列に入れている（1学年の人数＝両方の合計） |
+| `shizuoka_koukou_check.csv` | 検算の結果（学校・学科の合計＝表の合計行） |
+| `niad_daigaku_shizuoka.csv` | 静岡県内にある国公立大学の学部ごとの学年別学生数・学生数・入学者数（年度×大学×キャンパスの市×学部、男女計）。キャンパスの市は元データの「所在地」から |
+| `niad_daigaku_check.csv` | 検算の結果（学部の「計」の行＝学科の合計） |
 | `shizuoka_police_kyoshusho.csv` | 教習所別の運転免許取得者数・事故人員・事故者率（免許の種類×年×教習所、暦年） |
 | `police_futsu.csv` | 上のうち普通自動車免許の取得者数だけ（番号・教習所・年・取得者数） |
 | `shizuoka_police_check.csv` | 検算の結果（教習所の合計＝表の合計行） |
@@ -43,7 +49,7 @@
 
 ## 自動で動くタイミング
 
-**毎月10日 午前9時17分ごろ**（日本時間）に自動で動きます（静岡市。県警は9時27分、静岡県は9時37分、浜松市は9時47分ごろ）。
+**毎月10日 午前9時17分ごろ**（日本時間）に自動で動きます（静岡市。県警は9時27分、静岡県は9時37分、浜松市は9時47分、県の高校の募集定員は9時57分、国公立大学の学生数は10時07分ごろ）。
 市のデータは3か月ごと（3月末・6月末・9月末・12月末時点）の更新です。新しいデータがない月は、何も保存されません。
 失敗したときは、GitHub に登録しているメールアドレスに GitHub から通知が届きます。
 

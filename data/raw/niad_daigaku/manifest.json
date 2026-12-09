@@ -1,0 +1,54 @@
+{
+  "source_page": "https://portal.niad.ac.jp/ptrt/table.html",
+  "files": {
+    "8D_2021.xlsx": {
+      "年": 2021,
+      "url": "https://portal.niad.ac.jp/ptrt/xlsx2/R03/2021_08go_D.xlsx",
+      "row_text": "学部学生内訳(8-D)学科別学生数|入学志願者数|入学者数",
+      "page": "https://portal.niad.ac.jp/ptrt/r03.html",
+      "bytes": 343084,
+      "fetched_at": "2026-12-09T01:15:15+00:00"
+    },
+    "8D_2022.xlsx": {
+      "年": 2022,
+      "url": "https://portal.niad.ac.jp/ptrt/xlsx2/R04/2022_08go_D.xlsx",
+      "row_text": "学部学生内訳(8-D)学科別学生数|入学志願者数|入学者数",
+      "page": "https://portal.niad.ac.jp/ptrt/r04.html",
+      "bytes": 354904,
+      "fetched_at": "2026-12-09T01:15:23+00:00"
+    },
+    "8D_2023.xlsx": {
+      "年": 2023,
+      "url": "https://portal.niad.ac.jp/ptrt/xlsx2/R05/2023_08go_D.xlsx",
+      "row_text": "学部学生内訳(8-D)学科別学生数|入学志願者数|入学者数",
+      "page": "https://portal.niad.ac.jp/ptrt/r05.html",
+      "bytes": 346241,
+      "fetched_at": "2026-12-09T01:15:31+00:00"
+    },
+    "8D_2024.xlsx": {
+      "年": 2024,
+      "url": "https://portal.niad.ac.jp/ptrt/xlsx2/R06/2024_08go_D.xlsx",
+      "row_text": "学部学生内訳(8-D)学科別学生数|入学志願者数|入学者数",
+      "page": "https://portal.niad.ac.jp/ptrt/r06.html",
+      "bytes": 344655,
+      "fetched_at": "2026-12-09T01:15:38+00:00"
+    },
+    "8D_2025.xlsx": {
+      "年": 2025,
+      "url": "https://portal.niad.ac.jp/ptrt/xlsx2/R07/2025_08go_D.xlsx",
+      "row_text": "学部学生内訳(8-D)学科別学生数|入学志願者数|入学者数",
+      "page": "https://portal.niad.ac.jp/ptrt/r07.html",
+      "bytes": 342004,
+      "fetched_at": "2026-12-09T01:15:46+00:00"
+    },
+    "8D_2026.xlsx": {
+      "年": 2026,
+      "url": "https://portal.niad.ac.jp/ptrt/xlsx2/R08/2026_08go_D.xlsx",
+      "row_text": "学部学生内訳(8-D)学科別学生数|入学志願者数|入学者数",
+      "page": "https://portal.niad.ac.jp/ptrt/r08.html",
+      "bytes": 339472,
+      "fetched_at": "2026-12-09T01:15:53+00:00"
+    }
+  },
+  "updated_at": "2026-12-09T01:15:53+00:00"
+}
