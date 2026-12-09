@@ -35,3 +35,4 @@ venv/
 !data/raw/shizuoka_pref_age/*.xlsx
 !data/raw/hamamatsu_city_age/*.xls
 !data/raw/hamamatsu_city_age/*.xlsx
+!data/raw/shizuoka_koukou/*.pdf
