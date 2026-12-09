@@ -156,7 +156,9 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUT / "hamamatsu_machi_age.csv", index=False, encoding="utf-8-sig")
 
-    app = df.assign(町コード="", 区=df["現在の区"].fillna(df["区"]))[
+    # 秘匿グループの番号は地区ごとに振られているので、区（現在の区）の中で重ならないよう地区名を付ける
+    grp = df["地区"] + ":" + df["秘匿グループ"].astype("Int64").astype(str)
+    app = df.assign(町コード="", 区=df["現在の区"].fillna(df["区"]), 秘匿グループ=grp.where(df["秘匿グループ"].notna()))[
         ["時点", "町コード", "区", "町名", "秘匿グループ", "秘匿で空欄", "15～19歳", "総数", "18歳"]]
     app.to_csv(OUT / "hamamatsu_machi_15-19.csv", index=False, encoding="utf-8-sig")
 
