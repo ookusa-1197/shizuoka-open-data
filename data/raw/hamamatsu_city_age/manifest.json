@@ -1,0 +1,449 @@
+{
+  "source_pages": [
+    "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_nenreibetsu.html",
+    "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html"
+  ],
+  "files": {
+    "2020-10-01_中区.xls": {
+      "year": 2020,
+      "date": "2020-10-01",
+      "ward": "中区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r02-10-01_nakaku.xls",
+      "link_text": "（Excel：1,386KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 1418752,
+      "fetched_at": "2026-12-09T00:10:09+00:00"
+    },
+    "2020-10-01_北区.xls": {
+      "year": 2020,
+      "date": "2020-10-01",
+      "ward": "北区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r02-10-01_kitaku.xls",
+      "link_text": "（Excel：610KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 624128,
+      "fetched_at": "2026-12-09T00:10:13+00:00"
+    },
+    "2020-10-01_南区.xls": {
+      "year": 2020,
+      "date": "2020-10-01",
+      "ward": "南区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r02-10-01_minamiku.xls",
+      "link_text": "（Excel：460KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 470528,
+      "fetched_at": "2026-12-09T00:10:16+00:00"
+    },
+    "2020-10-01_天竜区.xls": {
+      "year": 2020,
+      "date": "2020-10-01",
+      "ward": "天竜区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r02-10-01_tenryuku.xls",
+      "link_text": "（Excel：1,283KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 1313280,
+      "fetched_at": "2026-12-09T00:10:20+00:00"
+    },
+    "2020-10-01_東区.xls": {
+      "year": 2020,
+      "date": "2020-10-01",
+      "ward": "東区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r02-10-01_higashiku.xls",
+      "link_text": "（Excel：650KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 665088,
+      "fetched_at": "2026-12-09T00:10:23+00:00"
+    },
+    "2020-10-01_浜北区.xls": {
+      "year": 2020,
+      "date": "2020-10-01",
+      "ward": "浜北区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r02-10-01_hamakitaku.xls",
+      "link_text": "（Excel：430KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 440320,
+      "fetched_at": "2026-12-09T00:10:27+00:00"
+    },
+    "2020-10-01_浜松市.xls": {
+      "year": 2020,
+      "date": "2020-10-01",
+      "ward": "浜松市",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r02-10-01_hamamatsushi.xls",
+      "link_text": "（Excel：52KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 53248,
+      "fetched_at": "2026-12-09T00:10:30+00:00"
+    },
+    "2020-10-01_西区.xls": {
+      "year": 2020,
+      "date": "2020-10-01",
+      "ward": "西区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r02-10-01_nishiku.xls",
+      "link_text": "（Excel：1,574KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 1611264,
+      "fetched_at": "2026-12-09T00:10:33+00:00"
+    },
+    "2021-10-01_中区.xls": {
+      "year": 2021,
+      "date": "2021-10-01",
+      "ward": "中区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r03-10-01_nakaku.xls",
+      "link_text": "（Excel：1,440KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 1474048,
+      "fetched_at": "2026-12-09T00:10:37+00:00"
+    },
+    "2021-10-01_北区.xls": {
+      "year": 2021,
+      "date": "2021-10-01",
+      "ward": "北区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r03-10-01_kitaku.xls",
+      "link_text": "（Excel：760KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 777728,
+      "fetched_at": "2026-12-09T00:10:41+00:00"
+    },
+    "2021-10-01_南区.xls": {
+      "year": 2021,
+      "date": "2021-10-01",
+      "ward": "南区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r03-10-01_minamiku.xls",
+      "link_text": "（Excel：477KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 488448,
+      "fetched_at": "2026-12-09T00:10:44+00:00"
+    },
+    "2021-10-01_天竜区.xls": {
+      "year": 2021,
+      "date": "2021-10-01",
+      "ward": "天竜区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r03-10-01_tenryuku.xls",
+      "link_text": "（Excel：1,454KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 1488384,
+      "fetched_at": "2026-12-09T00:10:48+00:00"
+    },
+    "2021-10-01_東区.xls": {
+      "year": 2021,
+      "date": "2021-10-01",
+      "ward": "東区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r03-10-01_higashiku.xls",
+      "link_text": "（Excel：655KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 670720,
+      "fetched_at": "2026-12-09T00:10:51+00:00"
+    },
+    "2021-10-01_浜北区.xls": {
+      "year": 2021,
+      "date": "2021-10-01",
+      "ward": "浜北区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r03-10-01_hamakitaku.xls",
+      "link_text": "（Excel：421KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 431104,
+      "fetched_at": "2026-12-09T00:10:55+00:00"
+    },
+    "2021-10-01_浜松市.xls": {
+      "year": 2021,
+      "date": "2021-10-01",
+      "ward": "浜松市",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r03-10-01_hamamatsushi.xls",
+      "link_text": "（Excel：59KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 60416,
+      "fetched_at": "2026-12-09T00:10:59+00:00"
+    },
+    "2021-10-01_西区.xls": {
+      "year": 2021,
+      "date": "2021-10-01",
+      "ward": "西区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r03-10-01_nishiku.xls",
+      "link_text": "（Excel：600KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 613888,
+      "fetched_at": "2026-12-09T00:11:03+00:00"
+    },
+    "2022-10-01_中区.xls": {
+      "year": 2022,
+      "date": "2022-10-01",
+      "ward": "中区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r04-10-01_nakaku.xls",
+      "link_text": "（Excel：1,499KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 1534464,
+      "fetched_at": "2026-12-09T00:11:07+00:00"
+    },
+    "2022-10-01_北区.xls": {
+      "year": 2022,
+      "date": "2022-10-01",
+      "ward": "北区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r04-10-01_kitaku.xls",
+      "link_text": "（Excel：678KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 693760,
+      "fetched_at": "2026-12-09T00:11:11+00:00"
+    },
+    "2022-10-01_南区.xls": {
+      "year": 2022,
+      "date": "2022-10-01",
+      "ward": "南区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r04-10-01_minamiku.xls",
+      "link_text": "（Excel：544KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 556544,
+      "fetched_at": "2026-12-09T00:11:14+00:00"
+    },
+    "2022-10-01_天竜区.xls": {
+      "year": 2022,
+      "date": "2022-10-01",
+      "ward": "天竜区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r04-10-01_tenryuku.xls",
+      "link_text": "（Excel：1,282KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 1312768,
+      "fetched_at": "2026-12-09T00:11:18+00:00"
+    },
+    "2022-10-01_東区.xls": {
+      "year": 2022,
+      "date": "2022-10-01",
+      "ward": "東区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r04-10-01_higashiku.xls",
+      "link_text": "（Excel：660KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 675840,
+      "fetched_at": "2026-12-09T00:11:22+00:00"
+    },
+    "2022-10-01_浜北区.xls": {
+      "year": 2022,
+      "date": "2022-10-01",
+      "ward": "浜北区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r04-10-01_hamakitaku.xls",
+      "link_text": "（Excel：454KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 464384,
+      "fetched_at": "2026-12-09T00:11:25+00:00"
+    },
+    "2022-10-01_浜松市.xls": {
+      "year": 2022,
+      "date": "2022-10-01",
+      "ward": "浜松市",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r04-10-01_hamamatsushi.xls",
+      "link_text": "（Excel：61KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 62464,
+      "fetched_at": "2026-12-09T00:11:28+00:00"
+    },
+    "2022-10-01_西区.xls": {
+      "year": 2022,
+      "date": "2022-10-01",
+      "ward": "西区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r04-10-01_nishiku.xls",
+      "link_text": "（Excel：579KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 592896,
+      "fetched_at": "2026-12-09T00:11:32+00:00"
+    },
+    "2023-10-01_中区.xls": {
+      "year": 2023,
+      "date": "2023-10-01",
+      "ward": "中区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r05-10-01_nakaku.xls",
+      "link_text": "（Excel：1,499KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 1392128,
+      "fetched_at": "2026-12-09T00:11:35+00:00"
+    },
+    "2023-10-01_北区.xls": {
+      "year": 2023,
+      "date": "2023-10-01",
+      "ward": "北区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r05-10-01_kitaku.xls",
+      "link_text": "（Excel：678KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 633856,
+      "fetched_at": "2026-12-09T00:11:39+00:00"
+    },
+    "2023-10-01_南区.xls": {
+      "year": 2023,
+      "date": "2023-10-01",
+      "ward": "南区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r05-10-01_minamiku.xls",
+      "link_text": "（Excel：544KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 467968,
+      "fetched_at": "2026-12-09T00:11:43+00:00"
+    },
+    "2023-10-01_天竜区.xls": {
+      "year": 2023,
+      "date": "2023-10-01",
+      "ward": "天竜区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r05-10-01_tenryuku.xls",
+      "link_text": "（Excel：1,306KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 1304576,
+      "fetched_at": "2026-12-09T00:11:47+00:00"
+    },
+    "2023-10-01_東区.xls": {
+      "year": 2023,
+      "date": "2023-10-01",
+      "ward": "東区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r05-10-01_higashiku.xls",
+      "link_text": "（Excel：660KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 646656,
+      "fetched_at": "2026-12-09T00:11:51+00:00"
+    },
+    "2023-10-01_浜北区.xls": {
+      "year": 2023,
+      "date": "2023-10-01",
+      "ward": "浜北区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r05-10-01_hamakitaku.xls",
+      "link_text": "（Excel：454KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 428544,
+      "fetched_at": "2026-12-09T00:11:54+00:00"
+    },
+    "2023-10-01_浜松市.xls": {
+      "year": 2023,
+      "date": "2023-10-01",
+      "ward": "浜松市",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r05-10-01_hamamatsushi.xls",
+      "link_text": "（Excel：61KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 50688,
+      "fetched_at": "2026-12-09T00:11:58+00:00"
+    },
+    "2023-10-01_西区.xls": {
+      "year": 2023,
+      "date": "2023-10-01",
+      "ward": "西区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r05-10-01_nishiku.xls",
+      "link_text": "（Excel：579KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 591360,
+      "fetched_at": "2026-12-09T00:12:01+00:00"
+    },
+    "2024-10-01_中央区.xlsx": {
+      "year": 2024,
+      "date": "2024-10-01",
+      "ward": "中央区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r06-10-01_chuouku.xlsx",
+      "link_text": "（Excel：2,439KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 2497125,
+      "fetched_at": "2026-12-09T00:12:05+00:00"
+    },
+    "2024-10-01_天竜区.xlsx": {
+      "year": 2024,
+      "date": "2024-10-01",
+      "ward": "天竜区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r06-10-01_tenryuku.xlsx",
+      "link_text": "（Excel：633KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 647728,
+      "fetched_at": "2026-12-09T00:12:10+00:00"
+    },
+    "2024-10-01_浜名区.xlsx": {
+      "year": 2024,
+      "date": "2024-10-01",
+      "ward": "浜名区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r06-10-01_hamanaku.xlsx",
+      "link_text": "（Excel：591KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 604289,
+      "fetched_at": "2026-12-09T00:12:14+00:00"
+    },
+    "2024-10-01_浜松市.xlsx": {
+      "year": 2024,
+      "date": "2024-10-01",
+      "ward": "浜松市",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r06-10-01_hamamatsushi.xlsx",
+      "link_text": "（Excel：23KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 22773,
+      "fetched_at": "2026-12-09T00:12:17+00:00"
+    },
+    "2025-10-01_中央区.xlsx": {
+      "year": 2025,
+      "date": "2025-10-01",
+      "ward": "中央区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r07-10-01_chuouku.xlsx",
+      "link_text": "（Excel：2,405KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 2461996,
+      "fetched_at": "2026-12-09T00:12:20+00:00"
+    },
+    "2025-10-01_天竜区.xlsx": {
+      "year": 2025,
+      "date": "2025-10-01",
+      "ward": "天竜区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r07-10-01_tenryuku.xlsx",
+      "link_text": "（Excel：980KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 1003122,
+      "fetched_at": "2026-12-09T00:12:24+00:00"
+    },
+    "2025-10-01_浜名区.xlsx": {
+      "year": 2025,
+      "date": "2025-10-01",
+      "ward": "浜名区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r07-10-01_hamanaku.xlsx",
+      "link_text": "（Excel：655KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 670124,
+      "fetched_at": "2026-12-09T00:12:28+00:00"
+    },
+    "2025-10-01_浜松市.xlsx": {
+      "year": 2025,
+      "date": "2025-10-01",
+      "ward": "浜松市",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/93655/jinkousu_areaage_r07-10-01_hamamatsushi.xlsx",
+      "link_text": "（Excel：23KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_past_nenreibetsu2.html",
+      "bytes": 22728,
+      "fetched_at": "2026-12-09T00:12:31+00:00"
+    },
+    "2026-10-01_中央区.xlsx": {
+      "year": 2026,
+      "date": "2026-10-01",
+      "ward": "中央区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/3764/jinkousu_areaage_r08-10-01_chuouku.xlsx",
+      "link_text": "（Excel：1,646KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_nenreibetsu.html",
+      "bytes": 1685353,
+      "fetched_at": "2026-12-09T00:12:35+00:00"
+    },
+    "2026-10-01_天竜区.xlsx": {
+      "year": 2026,
+      "date": "2026-10-01",
+      "ward": "天竜区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/3764/jinkousu_areaage_r08-10-01_tenryuku.xlsx",
+      "link_text": "（Excel：634KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_nenreibetsu.html",
+      "bytes": 648577,
+      "fetched_at": "2026-12-09T00:12:39+00:00"
+    },
+    "2026-10-01_浜名区.xlsx": {
+      "year": 2026,
+      "date": "2026-10-01",
+      "ward": "浜名区",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/3764/jinkousu_areaage_r08-10-01_hamanaku.xlsx",
+      "link_text": "（Excel：580KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_nenreibetsu.html",
+      "bytes": 593475,
+      "fetched_at": "2026-12-09T00:12:42+00:00"
+    },
+    "2026-10-01_浜松市.xlsx": {
+      "year": 2026,
+      "date": "2026-10-01",
+      "ward": "浜松市",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/documents/3764/jinkousu_areaage_r08-10-01_hamamatsushi.xlsx",
+      "link_text": "（Excel：23KB）",
+      "page": "https://www.city.hamamatsu.shizuoka.jp/gyousei/library/1_jinkou-setai/007_nenreibetsu.html",
+      "bytes": 22591,
+      "fetched_at": "2026-12-09T00:12:45+00:00"
+    }
+  },
+  "updated_at": "2026-12-09T00:12:45+00:00"
+}
