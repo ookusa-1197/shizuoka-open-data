@@ -40,3 +40,4 @@ venv/
 !data/raw/niad_daigaku/*.xlsx
 !data/raw/ipss_suikei/*.xls
 !data/raw/ipss_suikei/*.xlsx
+!data/raw/shizuoka_sotsugo/*.pdf
